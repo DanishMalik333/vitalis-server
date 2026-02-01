@@ -364,10 +364,10 @@ FodyWeavers.xsd
 
 # --- VITALIS SECRET KEYS & SECRETS ---
 # Ignore environment and local settings containing Gemini & Fitbit Keys
-appsettings.json
-appsettings.Development.json
-environment.ts
-environment.prod.ts
+/appsettings.json
+/appsettings.Development.json
+/environment.ts
+/environment.prod.ts
 
 # --- .NET CORE / ASP.NET CORE ---
 bin/
@@ -380,3 +380,4 @@ obj/
 # Ignore dev certificates and user secrets
 secrets.json
 *.pfx
+/appsettings.json
