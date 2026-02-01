@@ -1,0 +1,6 @@
+@Vitalis.Server_HostAddress = https://localhost:7002
+
+GET {{Vitalis.Server_HostAddress}}/health/steps
+Accept: application/json
+
+###

@@ -1,0 +1,8 @@
+@Vitalis.Server_HostAddress = https://localhost:7002
+
+GET {{Vitalis.Server_HostAddress}}/api/health/steps
+Accept: application/json
+# If testing with a bearer token, add:
+# Authorization: Bearer {{access_token}}
+
+###
